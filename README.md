@@ -30,6 +30,11 @@ composer require codebar-ag/laravel-m-files
 
 Install a package version whose row matches your application’s PHP and Laravel versions. Starting with **v14.x**, PHP 8.5 is required (Laravel 13); see [Packagist](https://packagist.org/packages/codebar-ag/laravel-m-files) for the exact tags.
 
+#### Upgrading to v14
+
+v14 changes only the requirements: PHP 8.5 and Laravel 13. The public API is unchanged, so an application
+that already runs on PHP 8.5 and Laravel 13 upgrades with `composer require codebar-ag/laravel-m-files:^14.0`.
+
 ## Configuration
 
 Publish the configuration file:

@@ -2,9 +2,13 @@
 
 All notable changes to `laravel-m-files` will be documented in this file.
 
-## Unreleased
+## v14.0.0 - 2026-12-08
 
-- Breaking: PHP 8.x–8.4 are no longer supported; PHP 8.5 is required.
+### Breaking
+- PHP 8.5 and Laravel 13 are required; older versions are no longer supported.
+
+### Dependencies
+- No dependency changes this month: `composer update -W` on PHP 8.5 found nothing to update.
 
 ## 0.0.0 - 2025-07-08
 
