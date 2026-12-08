@@ -24,10 +24,11 @@ composer require codebar-ag/laravel-m-files
 
 | Package release | PHP (Composer constraint) | Laravel |
 |-----------------|---------------------------|---------|
+| **v14.x** | `8.5.*` | **^13.0** |
 | **v13.x** | `8.3.*\|8.4.*\|8.5.*` | **^13.0** |
 | **v12.x** | `8.2.*\|8.3.*\|8.4.*` | **^12.0** |
 
-Install a package version whose row matches your application’s PHP and Laravel versions. The **current** major release is **v13.x** (see [Packagist](https://packagist.org/packages/codebar-ag/laravel-m-files) for the exact tag).
+Install a package version whose row matches your application’s PHP and Laravel versions. Starting with **v14.x**, PHP 8.5 is required (Laravel 13); see [Packagist](https://packagist.org/packages/codebar-ag/laravel-m-files) for the exact tags.
 
 ## Configuration
 
