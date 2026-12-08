@@ -19,20 +19,20 @@ parameters:
             path: tests/Feature/Requests/DownloadFileRequestTest.php
 
         -
-            message: '#^Readonly property CodebarAg\\MFiles\\DTO\\DownloadedFile\:\:\$content is assigned outside of its declaring class\.$#'
-            identifier: property.readOnlyAssignOutOfClass
+            message: '#^Assign to protected\(set\) property CodebarAg\\MFiles\\DTO\\DownloadedFile\:\:\$content\.$#'
+            identifier: assign.propertyProtectedSet
             count: 1
             path: tests/Unit/DTO/DownloadedFileTest.php
 
         -
-            message: '#^Readonly property CodebarAg\\MFiles\\DTO\\File\:\:\$id is assigned outside of its declaring class\.$#'
-            identifier: property.readOnlyAssignOutOfClass
+            message: '#^Assign to protected\(set\) property CodebarAg\\MFiles\\DTO\\File\:\:\$id\.$#'
+            identifier: assign.propertyProtectedSet
             count: 1
             path: tests/Unit/DTO/FileTest.php
 
         -
-            message: '#^Readonly property CodebarAg\\MFiles\\DTO\\ObjectProperties\:\:\$classId is assigned outside of its declaring class\.$#'
-            identifier: property.readOnlyAssignOutOfClass
+            message: '#^Assign to protected\(set\) property CodebarAg\\MFiles\\DTO\\ObjectProperties\:\:\$classId\.$#'
+            identifier: assign.propertyProtectedSet
             count: 1
             path: tests/Unit/DTO/ObjectPropertiesTest.php
 
